@@ -1,0 +1,22 @@
+{
+  "name": "healthwise-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HealthWise AI — intelligent digital health assistant. Static HTML/CSS/JS landing page, a React app, and a Spring Boot + MySQL backend.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test src/lib/labelParser.test.js"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}
